@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "appelmod",
+  "version": "1.2.0",
+  "name": "AppelMod",
+  "description": "Cheat-/Makro-Mod für den eigenen Server mit Freunden. Funktioniert nur im Singleplayer und auf Servern, auf denen diese Mod installiert ist.",
+  "icon": "assets/appelmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.appelmod.AppelMod"],
+    "client": ["de.appelmod.AppelModClient"]
+  },
+  "mixins": [{ "config": "appelmod.mixins.json", "environment": "client" }],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

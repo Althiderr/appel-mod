@@ -1,0 +1,21 @@
+APPELMOD - Fabric 1.21.11
+
+MOD BAUEN (einmal)
+1. Zip mit Rechtsklick > "Alle extrahieren" entpacken.
+2. bauen.bat doppelklicken und warten. Java 25 wird dabei automatisch
+   in den Unterordner "java" geladen (von adoptium.net), nichts wird installiert.
+3. Fertige Datei: appelmod-1.2.0.jar, direkt in diesem Ordner.
+
+INSTALLIEREN
+Die .jar UND Fabric API kommen in den mods-Ordner von
+- jedem Spieler, der mitmacht
+- eurem Fabric-Server (sonst bleibt alles gesperrt)
+
+BENUTZEN
+Rechte Umschalttaste = Menü
+G = Anchor-Makro      (auf einen Block schauen, Anchor + Glowstone in der Hotbar)
+H = Crystal Triple-Pop (auf den Gegner schauen, Crystals + Obsidian in der Hotbar)
+Regler: Pops = Anzahl Crystals (1 bis 3), Anchor = Tempo, Pause = Abstand
+zwischen den Crystals (T = Ticks, 20 Ticks = 1 Sekunde).
+Inv-Totem: Inventar öffnen, wenn die Offhand leer ist.
+Cobweb-Hit: einfach auf das Netz vor dem Gegner schlagen.
