@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.fpsboost.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityRenderDispatcherMixin", "ParticleEngineMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "fpsboost",
+  "version": "1.0.0",
+  "name": "FPS Boost",
+  "description": "Schnelle Grafik-Profile, weniger Partikel und Deko in der Ferne, FPS- und Ping-Anzeige. Am besten zusammen mit Sodium.",
+  "icon": "assets/fpsboost/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["de.fpsboost.FpsBoost"] },
+  "mixins": ["fpsboost.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
