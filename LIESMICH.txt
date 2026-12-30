@@ -1,0 +1,4 @@
+ALTHIDER FPS - Fabric 1.21.11
+.jar und Fabric API in den mods-Ordner legen. Am besten zusammen mit Sodium.
+F9 = Menü
+Maximal / Ausgewogen stellen die Grafik um, "Zurück" holt deine alten Einstellungen.

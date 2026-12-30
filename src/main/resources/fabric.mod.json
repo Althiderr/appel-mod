@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "althiderfps",
+  "version": "1.0.0",
+  "name": "Althider FPS",
+  "description": "Schnelle Grafik-Profile, weniger Partikel und Deko in der Ferne, FPS- und Ping-Anzeige. Am besten zusammen mit Sodium.",
+  "icon": "assets/althiderfps/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["de.althiderfps.AlthiderFps"] },
+  "mixins": ["althiderfps.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
