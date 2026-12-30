@@ -15,7 +15,12 @@ import net.minecraft.resources.Identifier;
 
 public class AppelModClient implements ClientModInitializer {
     public static Config config;
-    /** Nur true, wenn der Server (oder die eigene Singleplayer-Welt) die Mod hat. */
+    /**
+     * Freigabe ohne Mod auf dem Server: Ein Admin gibt einmal "/team add appelmod" ein.
+     * Teams schickt Minecraft von selbst an alle Spieler, und nur Admins können sie anlegen.
+     */
+    private static final String ALLOW_TEAM = "appelmod";
+    /** True, wenn der Server (oder die eigene Welt) selbst AppelMod hat. */
     private static volatile boolean allowed = false;
 
     static KeyMapping guiKey;
@@ -26,12 +31,13 @@ public class AppelModClient implements ClientModInitializer {
     private final CrystalMacro crystal = new CrystalMacro();
 
     public static boolean isAllowed() {
-        return allowed;
+        Minecraft mc = Minecraft.getInstance();
+        return allowed || mc.level != null && mc.level.getScoreboard().getPlayerTeam(ALLOW_TEAM) != null;
     }
 
     /** Freigabe vom Server und Hauptschalter im Menü. */
     public static boolean isActive() {
-        return allowed && config.enabled;
+        return isAllowed() && config.enabled;
     }
 
     @Override
@@ -66,11 +72,11 @@ public class AppelModClient implements ClientModInitializer {
             boolean anchorPressed = pressed(anchorKey);
             boolean crystalPressed = pressed(crystalKey);
 
-            if (!allowed) {
+            if (!isAllowed()) {
                 anchor.reset();
                 crystal.reset();
                 if (anchorPressed || crystalPressed) {
-                    message(client, "Gesperrt: Dieser Server hat AppelMod nicht installiert.");
+                    message(client, "Gesperrt: Ein Admin muss erst /team add appelmod eingeben.");
                 }
                 return;
             }

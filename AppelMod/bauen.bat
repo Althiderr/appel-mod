@@ -21,11 +21,11 @@ if not exist "%JAVA_HOME%\bin\java.exe" goto javafehler
 echo [2/2] AppelMod wird gebaut (beim ersten Mal ein paar Minuten)...
 call gradlew.bat build
 if errorlevel 1 goto baufehler
-copy /y "build\libs\appelmod-1.2.0.jar" "appelmod-1.2.0.jar" >nul
+copy /y "build\libs\appelmod-1.3.0.jar" "appelmod-1.3.0.jar" >nul
 if errorlevel 1 goto baufehler
 echo.
-echo FERTIG: appelmod-1.2.0.jar liegt jetzt in diesem Ordner.
-start "" explorer.exe /select,"%~dp0appelmod-1.2.0.jar"
+echo FERTIG: appelmod-1.3.0.jar liegt jetzt in diesem Ordner.
+start "" explorer.exe /select,"%~dp0appelmod-1.3.0.jar"
 pause
 exit /b 0
 

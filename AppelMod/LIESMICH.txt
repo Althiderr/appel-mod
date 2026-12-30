@@ -4,12 +4,16 @@ MOD BAUEN (einmal)
 1. Zip mit Rechtsklick > "Alle extrahieren" entpacken.
 2. bauen.bat doppelklicken und warten. Java 25 wird dabei automatisch
    in den Unterordner "java" geladen (von adoptium.net), nichts wird installiert.
-3. Fertige Datei: appelmod-1.2.0.jar, direkt in diesem Ordner.
+3. Fertige Datei: appelmod-1.3.0.jar, direkt in diesem Ordner.
 
 INSTALLIEREN
-Die .jar UND Fabric API kommen in den mods-Ordner von
-- jedem Spieler, der mitmacht
-- eurem Fabric-Server (sonst bleibt alles gesperrt)
+Die .jar UND Fabric API kommen in deinen mods-Ordner. Der Server braucht
+keine Mod und kann auch Vanilla oder Paper sein.
+
+SERVER FREIGEBEN (einmal, durch einen Admin)
+An:   /team add appelmod
+Aus:  /team remove appelmod
+In deiner eigenen Welt (auch im LAN) geht alles ohne Befehl.
 
 BENUTZEN
 Rechte Umschalttaste = Menü
